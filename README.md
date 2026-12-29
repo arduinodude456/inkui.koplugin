@@ -25,10 +25,6 @@ AppDock 9.x.x, from now on "AppDock Legacy", **will recieve patches and updates 
 ## INTRODUCING: Health and reading
 *Scedule brightness and warmth plans, manage break reminders and look at your reading statistics.*
 **New Health and reading section in settings**
-## INTRODUCING: TIC 80
-*Browse a collection of 100+ Games, Tools, Animations playable on the Tic80 port for AppDock!*
-## INTRODUCING: YouTube shorts and InkBlog
-**With InkBlog, you can now create your own blog, read the creations of others and share your reading achievements with your group!**
 
 ***
 
