@@ -4,7 +4,9 @@ Version 1.0 — November 2026
 
 Copyright © 2026 Djamil. All Rights Reserved.
 
-AppDock ("appdock.koplugin") is proprietary software. All rights are reserved by the copyright holder.
+AppDock ("appdock.koplugin", "inkui.koplugin") is proprietary software. All rights are reserved by the copyright holder.
+
+NOTE: "docklauncher", excluding plugins, is a modified fork of KOReader. AppDock proprietary license DOES NOT COVER DockLauncher or KOReader.
 
 1. Viewing and Personal Use
 
