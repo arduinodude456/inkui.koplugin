@@ -1,6 +1,6 @@
 AppDock Proprietary License
 
-Version 1.0 — November 2026
+Version 1.1 — December 2026
 
 Copyright © 2026 Djamil. All Rights Reserved.
 
