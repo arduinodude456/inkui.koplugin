@@ -1,4 +1,7 @@
-# AppDock
+# AppDock (Plugin Version)
+
+**The Color UI Plugin for your eReader**
+
 <img width="1072" height="1448" alt="92807" src="https://github.com/user-attachments/assets/fece3766-8a9d-4144-a9e7-87f097898412" />
 
 
@@ -8,6 +11,24 @@ Hi there, it's arduinodude456! I have to tel u something. **You can now use YouT
 Forget what I said. Why should anyone want to do this? But after all it is possible.
 
 ***
+
+# IMPORTANT
+### This is the KOReader plugin version of AppDock.
+Since AppDock 10, AppDock works best with its own launcher, DockLauncher (which is an edited version of KOReader).
+To reach a wider community, AppDock 10 was edited to work as KOReader Lua plugin. Because of the missing launcher, some things are different from the main version:
+1. Graphics / InkUI implementations
+> AppDock uses DockLauncher's UI implementations (for example the InkUI File Browser [different from the 'Files' app!]). KOReader doesn't have those, so AppDock uses KOReaders standard file browser. This can cause missing options or settings and doesn't look colored.
+2. **Speed**
+> AppDock 10 is **1.8-2.5x faster** than AppDock 9. As KOReader Plugin, AppDock can be slower in some specific cases.
+3. Deep software functions
+> AppDock 10 can modify a Kobo device's kernel, for example, to implement Bluetooth microphone services for some DApps. KOReader doesn't allow such mods.
+4. **Security, DGuard and Plugin Sandboxing**
+**AppDock 10 introduces two antivirus/safety tecnologies: DGuard, an antivirus app, and Plugin Sandboxing. SOME features of DGuard won't work with KOReader. Plugin Sandboxing, which also optimizes speed and visuals of third-party-plugins, is unavailable on KOReader installations.**
+
+### If you want to download the recommended AppDock version, install it via DockUpdate or download all files from (GitHub)[https://github.com/arduinodude456/appdock/]
+
+***
+
 
 # Announcements
 
